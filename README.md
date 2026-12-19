@@ -1,0 +1,2 @@
+# Clipping-
+Cutting video clips 
